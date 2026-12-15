@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Découvrir les lieux | Dakar Découverte</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* PHOTO DE COUVERTURE : TA PHOTO DE DAKAR */
+    .hero-lieux {
+      background:
+        linear-gradient(
+          90deg,
+          rgba(8, 31, 35, 0.82),
+          rgba(8, 31, 35, 0.35)
+        ),
+        url('images/hero-dakar.jpg') center/cover no-repeat;
+    }
+  </style>
+</head>
+
+<body class="bg-stone-50 text-slate-800">
+
+  <!-- MENU DE NAVIGATION -->
+  <header class="bg-slate-950 text-white">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+
+      <a href="index.html" class="text-2xl font-bold">
+        Dakar<span class="text-amber-400">.</span>
+      </a>
+
+      <div class="hidden items-center gap-8 md:flex">
+        <a href="index.html" class="transition hover:text-amber-300">
+          Accueil
+        </a>
+
+        <a href="lieux.html" class="font-semibold text-amber-300">
+          Découvrir les lieux
+        </a>
+      </div>
+
+      <a href="index.html"
+         class="rounded-full border border-white/40 px-5 py-2 text-sm font-semibold transition hover:bg-white hover:text-slate-900">
+        ← Retour à l'accueil
+      </a>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PHOTO DE COUVERTURE -->
+    <section class="hero-lieux flex min-h-[400px] items-center px-6 py-16 text-white md:min-h-[480px] md:py-20">
+
+      <div class="mx-auto w-full max-w-7xl">
+
+        <p class="mb-3 text-sm font-bold uppercase tracking-[.2em] text-amber-400">
+          Explorez la région
+        </p>
+
+        <h1 class="text-5xl font-bold md:text-6xl">
+          Les lieux à découvrir
+        </h1>
+
+        <p class="mt-5 max-w-2xl leading-8 text-white">
+          Culture, nature, loisirs et gastronomie : voici quelques endroits
+          incontournables pour découvrir Dakar et ses environs.
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-3 text-sm">
+
+          <span class="rounded-full bg-white/20 px-4 py-2">
+            6 lieux présentés
+          </span>
+
+          <span class="rounded-full bg-white/20 px-4 py-2">
+            Région de Dakar
+          </span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- LISTE DES LIEUX -->
+    <section class="mx-auto max-w-7xl px-6 py-14">
+
+      <div class="mb-8 flex flex-wrap items-center justify-between gap-3">
+
+        <div>
+          <h2 class="text-3xl font-bold text-slate-900">
+            Notre sélection
+          </h2>
+
+          <p class="mt-2 text-slate-500">
+            Choisissez un lieu et partez à sa découverte.
+          </p>
+        </div>
+
+        <span class="rounded-full bg-amber-100 px-4 py-2 text-sm font-bold text-amber-800">
+          6 destinations
+        </span>
+
+      </div>
+
+      <div class="grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
+
+        <!-- LIEU 1 : ILE DE NGOR -->
+        <article class="group overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-1 hover:shadow-xl">
+
+          <div class="relative overflow-hidden">
+            <img
+              class="h-60 w-full object-cover transition duration-500 group-hover:scale-105"
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Plage_de_Ngor,_Dakar_S%C3%A9n%C3%A9gal.jpg?width=1200"
+              alt="Île de Ngor">
+
+            <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-bold text-emerald-800">
+              Nature
+            </span>
+          </div>
+
+          <div class="p-6">
+            <h3 class="text-2xl font-bold">Île de Ngor</h3>
+
+            <p class="mt-2 text-sm font-semibold text-amber-700">
+              Ngor, Dakar
+            </p>
+
+            <p class="mt-3 leading-7 text-slate-600">
+              Une petite île pleine de charme, appréciée pour ses plages,
+              ses restaurants et son atmosphère paisible.
+            </p>
+
+            <a href="#"
+               class="mt-5 inline-flex font-bold text-slate-900 hover:text-amber-700">
+              Découvrir le lieu <span class="ml-2">→</span>
+            </a>
+          </div>
+
+        </article>
+
+        <!-- LIEU 2 : MONUMENT DE LA RENAISSANCE -->
+        <article class="group overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-1 hover:shadow-xl">
+
+          <div class="relative overflow-hidden">
+            <img
+              class="h-60 w-full object-cover transition duration-500 group-hover:scale-105"
+              src="https://ilove-senegal.com/wp-content/uploads/2025/04/Le-monument-de-la-renaissance-africaine-Dakar-Senegal-4-1024x576.jpg"
+              alt="Monument de la Renaissance africaine">
+
+            <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-bold text-violet-800">
+              Culture
+            </span>
+          </div>
+
+          <div class="p-6">
+            <h3 class="text-2xl font-bold">
+              Monument de la Renaissance
+            </h3>
+
+            <p class="mt-2 text-sm font-semibold text-amber-700">
+              Ouakam, Dakar
+            </p>
+
+            <p class="mt-3 leading-7 text-slate-600">
+              Un monument imposant qui offre un panorama remarquable
+              sur Dakar et l'océan Atlantique.
+            </p>
+
+            <a href="#"
+               class="mt-5 inline-flex font-bold text-slate-900 hover:text-amber-700">
+              Découvrir le lieu <span class="ml-2">→</span>
+            </a>
+          </div>
+
+        </article>
+
+        <!-- LIEU 3 : PLAGE DE YOFF -->
+        <article class="group overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-1 hover:shadow-xl">
+
+          <div class="relative overflow-hidden">
+            <img
+              class="h-60 w-full object-cover transition duration-500 group-hover:scale-105"
+              src="https://iahbr.tmgrup.com.tr/album/2025/07/28/1753691586252.jpeg"
+              alt="Plage de Yoff">
+
+            <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-bold text-sky-800">
+              Loisirs
+            </span>
+          </div>
+
+          <div class="p-6">
+            <h3 class="text-2xl font-bold">Plage de Yoff</h3>
+
+            <p class="mt-2 text-sm font-semibold text-amber-700">
+              Yoff, Dakar
+            </p>
+
+            <p class="mt-3 leading-7 text-slate-600">
+              Une plage populaire pour se promener, admirer l'océan
+              et découvrir l'ambiance du quartier.
+            </p>
+
+            <a href="#"
+               class="mt-5 inline-flex font-bold text-slate-900 hover:text-amber-700">
+              Découvrir le lieu <span class="ml-2">→</span>
+            </a>
+          </div>
+
+        </article>
+
+        <!-- LIEU 4 : ILE DE GOREE -->
+        <article class="group overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-1 hover:shadow-xl">
+
+          <div class="relative overflow-hidden">
+            <img
+              class="h-60 w-full object-cover transition duration-500 group-hover:scale-105"
+              src="https://cdn.tripinafrica.com/places/goree-patrimoine-de-lhumanite-VAO0w.jpg"
+              alt="Île de Gorée">
+
+            <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-bold text-violet-800">
+              Culture
+            </span>
+          </div>
+
+          <div class="p-6">
+            <h3 class="text-2xl font-bold">Île de Gorée</h3>
+
+            <p class="mt-2 text-sm font-semibold text-amber-700">
+              Face à Dakar
+            </p>
+
+            <p class="mt-3 leading-7 text-slate-600">
+              Un lieu chargé d'histoire, connu pour ses ruelles,
+              ses maisons colorées et son patrimoine mémoriel.
+            </p>
+
+            <a href="#"
+               class="mt-5 inline-flex font-bold text-slate-900 hover:text-amber-700">
+              Découvrir le lieu <span class="ml-2">→</span>
+            </a>
+          </div>
+
+        </article>
+
+        <!-- LIEU 5 : PHARE DES MAMELLES -->
+        <article class="group overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-1 hover:shadow-xl">
+
+          <div class="relative overflow-hidden">
+            <img
+              class="h-60 w-full object-cover transition duration-500 group-hover:scale-105"
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Mamelles_lighthouse_-_Dakar_-_2.jpg/1280px-Mamelles_lighthouse_-_Dakar_-_2.jpg"
+              alt="Phare des Mamelles">
+
+            <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-bold text-emerald-800">
+              Patrimoine
+            </span>
+          </div>
+
+          <div class="p-6">
+            <h3 class="text-2xl font-bold">Phare des Mamelles</h3>
+
+            <p class="mt-2 text-sm font-semibold text-amber-700">
+              Mamelles, Dakar
+            </p>
+
+            <p class="mt-3 leading-7 text-slate-600">
+              Un site emblématique situé sur les Mamelles,
+              apprécié pour son cadre et sa vue sur la presqu'île.
+            </p>
+
+            <a href="#"
+               class="mt-5 inline-flex font-bold text-slate-900 hover:text-amber-700">
+              Découvrir le lieu <span class="ml-2">→</span>
+            </a>
+          </div>
+
+        </article>
+
+        <!-- LIEU 6 : MARCHE KERMEL -->
+        <article class="group overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-1 hover:shadow-xl">
+
+          <div class="relative overflow-hidden">
+            <img
+              class="h-60 w-full object-cover transition duration-500 group-hover:scale-105"
+              src="https://cdn.tripinafrica.com/places/marche_kermel-1f6CV.jpg"
+              alt="Marché Kermel">
+
+            <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-bold text-orange-800">
+              Restauration
+            </span>
+          </div>
+
+          <div class="p-6">
+            <h3 class="text-2xl font-bold">Marché Kermel</h3>
+
+            <p class="mt-2 text-sm font-semibold text-amber-700">
+              Plateau, Dakar
+            </p>
+
+            <p class="mt-3 leading-7 text-slate-600">
+              Un marché historique où découvrir des produits locaux,
+              des couleurs et l'animation du centre-ville.
+            </p>
+
+            <a href="#"
+               class="mt-5 inline-flex font-bold text-slate-900 hover:text-amber-700">
+              Découvrir le lieu <span class="ml-2">→</span>
+            </a>
+          </div>
+
+        </article>
+
+      </div>
+
+      <!-- RETOUR A L'ACCUEIL -->
+      <div class="mt-14 rounded-3xl bg-amber-50 p-8 text-center md:p-12">
+
+        <h2 class="text-3xl font-bold text-slate-900">
+          Prêt à explorer Dakar ?
+        </h2>
+
+        <p class="mx-auto mt-3 max-w-xl leading-7 text-slate-600">
+          Revenez à l'accueil pour découvrir la présentation
+          de Dakar Découverte.
+        </p>
+
+        <a href="index.html"
+           class="mt-6 inline-flex rounded-full bg-slate-900 px-7 py-3 font-bold text-white transition hover:bg-amber-700">
+          Retour à l'accueil
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer class="bg-slate-950 py-8 text-center text-sm text-slate-400">
+
+    <p>
+      <span class="font-bold text-white">Dakar Découverte</span>
+      — Explorez, découvrez, profitez.
+    </p>
+
+    <p class="mt-2">
+      Projet pédagogique • Interface réalisée avec Tailwind CSS
+    </p>
+
+  </footer>
+
+</body>
+</html>
