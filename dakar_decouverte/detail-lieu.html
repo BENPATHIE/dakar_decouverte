@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Île de Ngor | Dakar Découverte</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .hero-detail {
+      background:
+        linear-gradient(
+          90deg,
+          rgba(8, 31, 35, 0.85),
+          rgba(8, 31, 35, 0.35)
+        ),
+        url('https://commons.wikimedia.org/wiki/Special:FilePath/Plage_de_Ngor,_Dakar_S%C3%A9n%C3%A9gal.jpg?width=1600')
+        center/cover no-repeat;
+    }
+  </style>
+</head>
+
+<body class="bg-stone-50 text-slate-800">
+
+  <!-- MENU DE NAVIGATION -->
+  <header class="bg-slate-950 text-white">
+
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+
+      <a href="index.html" class="text-2xl font-bold">
+        Dakar<span class="text-amber-400">.</span>
+      </a>
+
+      <div class="hidden items-center gap-8 md:flex">
+
+        <a href="index.html" class="transition hover:text-amber-300">
+          Accueil
+        </a>
+
+        <a href="lieux.html" class="font-semibold text-amber-300">
+          Découvrir les lieux
+        </a>
+
+      </div>
+
+      <a href="lieux.html"
+         class="rounded-full border border-white/40 px-5 py-2 text-sm font-semibold transition hover:bg-white hover:text-slate-900">
+
+        ← Retour aux lieux
+
+      </a>
+
+    </nav>
+
+  </header>
+
+
+  <main>
+
+    <!-- PHOTO DE COUVERTURE -->
+    <section class="hero-detail flex min-h-[400px] items-center px-6 py-20 text-white md:min-h-[480px]">
+
+      <div class="mx-auto w-full max-w-7xl">
+
+        <p class="mb-4 text-sm font-bold uppercase tracking-[.2em] text-amber-400">
+
+          Découvrez Dakar
+
+        </p>
+
+        <span class="inline-block rounded-full bg-emerald-500/90 px-4 py-2 text-sm font-bold text-white">
+
+          Nature
+
+        </span>
+
+        <h1 class="mt-5 text-5xl font-bold md:text-7xl">
+
+          Île de Ngor
+
+        </h1>
+
+        <p class="mt-5 max-w-2xl text-lg leading-8 text-white/90">
+
+          Une petite île pleine de charme, entre plages, mer et découvertes.
+
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- FICHE DETAILLEE DU LIEU -->
+    <section class="mx-auto max-w-7xl px-6 py-16">
+
+      <div class="grid gap-12 lg:grid-cols-3">
+
+        <!-- INFORMATIONS PRINCIPALES -->
+        <div class="lg:col-span-2">
+
+          <p class="mb-3 text-sm font-bold uppercase tracking-[.2em] text-amber-600">
+
+            Présentation du lieu
+
+          </p>
+
+          <h2 class="text-4xl font-bold text-slate-900">
+
+            À propos de l'Île de Ngor
+
+          </h2>
+
+          <p class="mt-6 leading-8 text-slate-600">
+
+            L'île de Ngor est une petite île située au large du quartier
+            de Ngor, dans la région de Dakar, au Sénégal.
+
+            Elle est appréciée pour son cadre naturel, ses plages,
+            ses restaurants et son atmosphère paisible.
+
+            C'est un endroit idéal pour s'éloigner de l'agitation
+            de la ville, profiter de la mer et passer un moment
+            agréable en famille ou entre amis.
+
+            Les visiteurs peuvent se promener dans les ruelles,
+            découvrir les paysages côtiers, se détendre sur la plage
+            et profiter des activités proposées sur place.
+
+          </p>
+
+
+          <!-- GRANDE IMAGE DU LIEU -->
+          <div class="mt-10 overflow-hidden rounded-3xl shadow-lg">
+
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Plage_de_Ngor,_Dakar_S%C3%A9n%C3%A9gal.jpg?width=1600"
+              alt="Vue de la plage de l'île de Ngor"
+              class="h-[300px] w-full object-cover md:h-[450px]"
+            >
+
+          </div>
+
+
+          <!-- CE QUE L'ON PEUT FAIRE -->
+          <div class="mt-12">
+
+            <h2 class="text-3xl font-bold text-slate-900">
+
+              Que peut-on faire sur l'île ?
+
+            </h2>
+
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+
+              <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200">
+
+                <div class="text-3xl">🏖️</div>
+
+                <h3 class="mt-3 text-xl font-bold">
+
+                  Profiter des plages
+
+                </h3>
+
+                <p class="mt-2 text-sm leading-7 text-slate-600">
+
+                  Se détendre au bord de la mer et profiter
+                  du paysage.
+
+                </p>
+
+              </div>
+
+
+              <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200">
+
+                <div class="text-3xl">🚤</div>
+
+                <h3 class="mt-3 text-xl font-bold">
+
+                  Faire une traversée
+
+                </h3>
+
+                <p class="mt-2 text-sm leading-7 text-slate-600">
+
+                  Rejoindre l'île en embarcation depuis
+                  le quartier de Ngor.
+
+                </p>
+
+              </div>
+
+
+              <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200">
+
+                <div class="text-3xl">🍽️</div>
+
+                <h3 class="mt-3 text-xl font-bold">
+
+                  Découvrir la gastronomie
+
+                </h3>
+
+                <p class="mt-2 text-sm leading-7 text-slate-600">
+
+                  Profiter des restaurants et découvrir
+                  les spécialités locales.
+
+                </p>
+
+              </div>
+
+
+              <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200">
+
+                <div class="text-3xl">📸</div>
+
+                <h3 class="mt-3 text-xl font-bold">
+
+                  Admirer le paysage
+
+                </h3>
+
+                <p class="mt-2 text-sm leading-7 text-slate-600">
+
+                  Se promener et prendre des photos
+                  des paysages marins.
+
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- INFORMATIONS PRATIQUES -->
+        <aside class="space-y-6">
+
+          <!-- ADRESSE -->
+          <div class="rounded-3xl bg-white p-7 shadow-sm ring-1 ring-slate-200">
+
+            <h3 class="text-2xl font-bold text-slate-900">
+
+              Informations pratiques
+
+            </h3>
+
+            <div class="mt-6 space-y-5">
+
+              <div>
+
+                <p class="text-sm font-semibold text-slate-400">
+
+                  📍 Adresse
+
+                </p>
+
+                <p class="mt-1 font-semibold text-slate-800">
+
+                  Ngor, Dakar, Sénégal
+
+                </p>
+
+              </div>
+
+
+              <div>
+
+                <p class="text-sm font-semibold text-slate-400">
+
+                  🏷️ Catégorie
+
+                </p>
+
+                <p class="mt-1 font-semibold text-emerald-700">
+
+                  Nature
+
+                </p>
+
+              </div>
+
+
+              <div>
+
+                <p class="text-sm font-semibold text-slate-400">
+
+                  🚤 Accès
+
+                </p>
+
+                <p class="mt-1 font-semibold text-slate-800">
+
+                  Traversée en embarcation depuis Ngor.
+
+                </p>
+
+              </div>
+
+
+              <div>
+
+                <p class="text-sm font-semibold text-slate-400">
+
+                  🕒 Horaires
+
+                </p>
+
+                <p class="mt-1 leading-7 text-slate-700">
+
+                  Accessible selon les horaires des traversées
+                  en embarcation. Il est conseillé de se renseigner
+                  avant le déplacement.
+
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- CONSEIL AUX VISITEURS -->
+          <div class="rounded-3xl bg-amber-50 p-7">
+
+            <h3 class="text-xl font-bold text-slate-900">
+
+              Conseil aux visiteurs
+
+            </h3>
+
+            <p class="mt-3 text-sm leading-7 text-slate-600">
+
+              Pensez à vérifier les horaires de traversée
+              avant votre visite et à respecter l'environnement
+              naturel de l'île.
+
+            </p>
+
+          </div>
+
+
+          <!-- BOUTON RETOUR -->
+          <a
+            href="lieux.html"
+            class="flex w-full items-center justify-center rounded-full bg-slate-900 px-6 py-4 font-bold text-white transition hover:bg-amber-600"
+          >
+
+            ← Retour à la liste des lieux
+
+          </a>
+
+        </aside>
+
+      </div>
+
+    </section>
+
+
+    <!-- SECTION DE FIN -->
+    <section class="bg-white py-16">
+
+      <div class="mx-auto max-w-7xl px-6 text-center">
+
+        <p class="text-sm font-bold uppercase tracking-[.2em] text-amber-600">
+
+          Dakar Découverte
+
+        </p>
+
+        <h2 class="mt-3 text-3xl font-bold text-slate-900 md:text-4xl">
+
+          Continuez votre exploration !
+
+        </h2>
+
+        <p class="mx-auto mt-4 max-w-xl leading-7 text-slate-600">
+
+          Découvrez d'autres endroits magnifiques dans la région
+          de Dakar et profitez de nouvelles expériences.
+
+        </p>
+
+        <a
+          href="lieux.html"
+          class="mt-7 inline-flex rounded-full bg-amber-400 px-8 py-3.5 font-bold text-slate-900 transition hover:bg-amber-300"
+        >
+
+          Découvrir les autres lieux →
+
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- PIED DE PAGE -->
+  <footer class="bg-slate-950 py-8 text-center text-sm text-slate-400">
+
+    <p>
+
+      <span class="font-bold text-white">Dakar Découverte</span>
+
+      — Explorez, découvrez, profitez.
+
+    </p>
+
+    <p class="mt-2">
+
+      Projet pédagogique • Interface réalisée avec Tailwind CSS
+
+    </p>
+
+  </footer>
+
+</body>
+</html>
